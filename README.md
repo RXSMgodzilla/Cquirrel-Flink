@@ -1,2 +1,2 @@
 # Cquirrel-Flink
-Hkust IP Cquirrel
+HKUST IP Cquirrel
