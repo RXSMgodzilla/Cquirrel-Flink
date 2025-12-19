@@ -1,5 +1,6 @@
 # Cquirrel-Flink
-HKUST IP Cquirrel
+HKUST IP Cquirrel  
+
 Cquirrel-Flink is a high-performance streaming incremental computing framework built on Apache Flink, designed to transform traditional TPC-H batch query processing into low-latency, high-precision real-time stream processing tasks.
 
 # Introduction
