@@ -12,10 +12,11 @@ This project implements Q3 (multi-table cascading join) and Q6 (single-table pre
 - OS Ubuntu
 
 # Experiment Step
-Step 1: The test data is generated using data_prepare.py, and the data size is controlled by adjusting parameters within the file.␣␣
-Step 2: Use Maven to clean up and package all the code.␣␣
-Step 3：Submit the task to the Flink runtime environment. The job will read the paths defined in the configuration file and write the results to output.csv in real time.␣␣
-Step 4: Verify the correctness of the results using the corresponding verification procedure.
+Step 1: The test data is generated using data_prepare.py, and the data size is controlled by adjusting parameters within the file.  
+Step 2: Use Maven to clean up and package all the code.  
+Step 3: Submit the task to the Flink runtime environment. The job will read the paths defined in the configuration file and write the results to output.csv in real time.  
+Step 4: Verify the correctness of the results using the corresponding verification procedure.  
+
 
 # Note
 To run Q6, please replace the contents of the File for Q6 folder in the main program.
